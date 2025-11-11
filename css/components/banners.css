@@ -1,0 +1,10 @@
+.banner {
+  display: flex;
+  flex-direction: column;
+  background-position: center;
+  background-size: cover;
+  padding: 100px;
+  align-items: flex-start;
+  justify-content: center;
+  height: 500px;
+}

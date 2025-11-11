@@ -1,0 +1,25 @@
+.footer {
+  background-color: rgb(48, 48, 48);
+  text-align: center;
+  padding: 60px;
+}
+
+.links > p {
+  color: grey;
+  font-weight: 700;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0px;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.footer .list-inline i {
+  color: lightgreen;
+  font-size: 24px;
+}
